@@ -1,8 +1,3 @@
-<!-- Dark Futuristic Header -->
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=wave&color=0:0f0c29,100:302b63&height=200&section=header&text=CHRIStheGuru&fontSize=50&animation=fadeIn&fontColor=00FFCC&fontAlignY=35" />
-</p>
-
 <h1 align="center" style="color:#00FFCC;">Hi 👋, I'm CHRIStheGuru</h1>
 <h3 align="center" style="color:#FFFFFF;">Web & Mobile Developer • AI & Blockchain Enthusiast</h3>
 
