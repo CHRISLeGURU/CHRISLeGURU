@@ -1,5 +1,5 @@
 <h1 align="center" style="color:#00FFCC;">Hi 👋, I'm CHRIStheGuru</h1>
-<h3 align="center" style="color:#FFFFFF;">Web & Mobile Developer • AI & Blockchain Enthusiast</h3>
+<h3 align="center" style="color:#FFFFFF;">Web & Mobile Developer • AI & Blockchain(web3) Enthusiast</h3>
 
 <p align="center" style="color:#AAAAAA;"><i>Building modern, intelligent and decentralized digital experiences.</i></p>
 
